@@ -34,12 +34,6 @@ Refer to separate files for detailed explanations of each section:
 - **Initial exploration** focuses on understanding the database structure (tables and their attributes).
 - **Data cleaning** involves categorizing demographics (age, gender) and handling missing/ambiguous entries.
 
-### **Key Findings:**
-
-- **Age distribution:** Highest concentration in the 31-35 age group.
-- **Gender distribution:** "Unknown" category most frequent, followed by females.
-- **Correlation between mental health and work:** Strong correlation observed between mental health conditions and discussing them at work.
-- **Work environment:** Supportive environments facilitate open discussions about mental health.
 
 ### **Visualizations (separate files):**
 
