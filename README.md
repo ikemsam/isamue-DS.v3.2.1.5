@@ -24,7 +24,6 @@ Refer to separate files for detailed explanations of each section:
 - **Data Exploration**
 - **Data Cleaning**
 - **Exploratory Data Analysis (EDA)**
-- **Statistical Analysis**
 - **Key Findings**
 - **Visualizations**
 - **Conclusion**
@@ -43,9 +42,8 @@ Refer to separate files for detailed explanations of each section:
 
 ### **Statistical Analysis:**
 
-- **Hypothesis testing (chi-square test):** Aimed to determine the significance of observed correlations. Inconclusive results due to potential lack of data variability.
 - **Confidence intervals** calculated for prevalence rates of mental health conditions to assess estimate accuracy.
 
 ### **Conclusion:**
 
-The project revealed a significant link between mental health and workplace dynamics. Demographics provide context, while correlations highlight the need for better mental health support in the workplace. Further exploration with potentially additional data is recommended due to inconclusive statistical tests.
+The project revealed a significant link between mental health and workplace dynamics. Further exploration with potentially additional data is recommended due to inconclusive statistical tests.
